@@ -1,15 +1,15 @@
 {
  "schema": 4,
  "fx": {
-  "date": "2026-11-17",
+  "date": "2026-11-20",
   "source": "ECB via frankfurter.app",
   "rates": {
-   "AUD": 12306,
-   "CAD": 12785
+   "AUD": 12174,
+   "CAD": 12765
   }
  },
- "generated": "2026-11-18T02:15:59.090Z",
- "retrieved": "2026-11-18",
+ "generated": "2026-11-23T10:54:27.757Z",
+ "retrieved": "2026-11-23",
  "sources": [
   {
    "label": "Pace Athletic",
@@ -26,6 +26,44 @@
  ],
  "models": [
   {
+   "id": "altra-vanish-tempo-2-white-coral",
+   "brand": "Altra",
+   "model": "Vanish Tempo 2 White/Coral",
+   "released": "2026-11-19",
+   "approx": true,
+   "use": "tempo",
+   "specs": {
+    "weightG": 243,
+    "dropMm": 4,
+    "stackMm": 34,
+    "plate": "plate",
+    "price": 198,
+    "priceCurrency": "AUD"
+   },
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0524/9024/0175/files/altra-running-mens-and-womensvanish-tempo-2-white-coral-1.jpg?width=480",
+    "credit": "Up There Athletics",
+    "page": "https://upthereathletics.com/products/altra-mens-vanish-tempo-2-white-coral"
+   },
+   "source": {
+    "label": "Up There Athletics",
+    "url": "https://upthereathletics.com/products/altra-mens-vanish-tempo-2-white-coral"
+   },
+   "sources": [
+    {
+     "label": "Up There Athletics",
+     "url": "https://upthereathletics.com/products/altra-mens-vanish-tempo-2-white-coral"
+    }
+   ],
+   "plus": [
+    "Ada plate untuk dorongan di pace cepat"
+   ],
+   "minus": [
+    "Drop rendah (4 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi"
+   ],
+   "auto": true
+  },
+  {
    "id": "brooks-adrenaline-gts-26",
    "brand": "Brooks",
    "model": "Adrenaline GTS 26",
@@ -34,7 +72,7 @@
    "use": "daily",
    "specs": {
     "stability": true,
-    "price": 186,
+    "price": 184,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -56,7 +94,7 @@
     "Disebut sebagai sepatu stability/support"
    ],
    "minus": [
-    "Harga di atas median kategorinya (186 vs 143 AUD)"
+    "Harga di atas median kategorinya (184 vs 143 AUD)"
    ],
    "auto": true
   },
@@ -69,7 +107,7 @@
    "use": "long",
    "specs": {
     "waterproof": true,
-    "price": 155,
+    "price": 153,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -104,7 +142,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 134,
+    "price": 133,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -138,7 +176,7 @@
     "dropMm": 6,
     "plate": "carbon",
     "trail": true,
-    "price": 250,
+    "price": 247,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -161,7 +199,7 @@
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (250 vs 154 AUD)"
+    "Harga di atas median kategorinya (247 vs 154 AUD)"
    ],
    "auto": true
   },
@@ -174,7 +212,7 @@
    "use": "tempo",
    "specs": {
     "plate": "plate",
-    "price": 193,
+    "price": 190,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -207,7 +245,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 206,
+    "price": 204,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -241,13 +279,13 @@
    "approx": true,
    "use": "tempo",
    "specs": {
-    "price": 165,
+    "price": 163,
     "priceCurrency": "AUD"
    },
    "image": {
-    "url": "https://cdn.shopify.com/s/files/1/0288/5962/files/Mens-Li-Ning-Red-Hare-9-Ultra-Champagne-White-Sunset-ARPW007-38.jpg?width=480",
+    "url": "https://cdn.shopify.com/s/files/1/0288/5962/files/Mens-Li-Ning-Red-Hare-9-Ultra-Black-ARPW007-3.jpg?width=480",
     "credit": "Pace Athletic",
-    "page": "https://www.paceathletic.com/products/mens-li-ning-red-hare-9-ultra-arpw007-38"
+    "page": "https://www.paceathletic.com/products/mens-li-ning-red-hare-ultra-arpw007-3"
    },
    "source": {
     "label": "Pace Athletic",
@@ -256,7 +294,7 @@
    "sources": [
     {
      "label": "Pace Athletic",
-     "url": "https://www.paceathletic.com/products/mens-li-ning-red-hare-9-ultra-arpw007-38"
+     "url": "https://www.paceathletic.com/products/mens-li-ning-red-hare-ultra-arpw007-3"
     }
    ],
    "plus": [],
@@ -273,7 +311,7 @@
    "specs": {
     "weightG": 177,
     "dropMm": 7,
-    "price": 175,
+    "price": 173,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -292,10 +330,10 @@
     }
    ],
    "plus": [
-    "Ringan untuk kategorinya (177 g vs median 265 g)"
+    "Ringan untuk kategorinya (177 g vs median 227 g)"
    ],
    "minus": [
-    "Harga di atas median kategorinya (175 vs 143 AUD)"
+    "Harga di atas median kategorinya (173 vs 143 AUD)"
    ],
    "auto": true
   },
@@ -311,7 +349,7 @@
     "dropMm": 3,
     "stackMm": 36,
     "plate": "carbon",
-    "price": 655,
+    "price": 648,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -336,7 +374,7 @@
    "minus": [
     "Drop rendah (3 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi",
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (655 vs 206 AUD)"
+    "Harga di atas median kategorinya (648 vs 204 AUD)"
    ],
    "auto": true
   },
@@ -351,7 +389,7 @@
     "weightG": 355,
     "dropMm": 12,
     "stackMm": 46,
-    "price": 375,
+    "price": 370,
     "priceCurrency": "CAD",
     "plate": "carbon"
    },
@@ -382,33 +420,41 @@
    "minus": [
     "Lebih berat dari kebanyakan di kategorinya (355 g vs median 188 g)",
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (375 vs 206 CAD)"
+    "Harga di atas median kategorinya (370 vs 204 CAD)"
    ],
    "auto": true
   },
   {
    "id": "adidas-adizero-adios-pro-evo-3",
    "brand": "adidas",
-   "model": "Adizero Adios Pro EVO 3",
+   "model": "Adizero Adios Pro Evo 3",
    "released": "2026-10-29",
    "approx": true,
    "use": "race",
    "specs": {
+    "price": 509,
+    "priceCurrency": "CAD",
     "dropMm": 3,
-    "stackMm": 39,
-    "price": 464,
-    "priceCurrency": "CAD"
+    "stackMm": 39
    },
    "image": {
-    "url": "https://cdn.shopify.com/s/files/1/0741/1015/files/KH7678_LEAD.png?width=480",
-    "credit": "Vancouver Running Co.",
-    "page": "https://vanrunco.com/products/adidas-adizero-adios-pro-evo-3-unisex-kh7678"
+    "url": "https://cdn.shopify.com/s/files/1/0288/5962/files/Unisex-adidas-Adizero-Adios-Pro-Evo-3-Footwear-White_Core-Black_Solar-Turbo-KH7678.jpg?width=480",
+    "credit": "Pace Athletic",
+    "page": "https://www.paceathletic.com/products/unisex-adidas-adizero-adios-pro-evo-3-kh7678"
    },
    "source": {
     "label": "Vancouver Running Co.",
     "url": "https://vanrunco.com/products/adidas-adizero-adios-pro-evo-3-unisex-kh7678"
    },
    "sources": [
+    {
+     "label": "Pace Athletic",
+     "url": "https://www.paceathletic.com/products/unisex-adidas-adizero-adios-pro-evo-3-kh7678"
+    },
+    {
+     "label": "Up There Athletics",
+     "url": "https://upthereathletics.com/products/adidas-adizero-adios-pro-evo-3-footwear-white-core-black-solar-turbo"
+    },
     {
      "label": "Vancouver Running Co.",
      "url": "https://vanrunco.com/products/adidas-adizero-adios-pro-evo-3-unisex-kh7678"
@@ -419,7 +465,7 @@
    ],
    "minus": [
     "Drop rendah (3 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi",
-    "Harga di atas median kategorinya (464 vs 206 CAD)"
+    "Harga di atas median kategorinya (509 vs 204 CAD)"
    ],
    "auto": true
   },
@@ -433,7 +479,7 @@
    "specs": {
     "weightG": 225,
     "dropMm": 9,
-    "price": 143,
+    "price": 100,
     "priceCurrency": "CAD"
    },
    "image": {
@@ -452,7 +498,7 @@
     }
    ],
    "plus": [
-    "Ringan untuk kategorinya (225 g vs median 265 g)"
+    "Harga di bawah median kategorinya (100 vs 143 CAD)"
    ],
    "minus": [],
    "auto": true
@@ -465,7 +511,7 @@
    "approx": true,
    "use": "daily",
    "specs": {
-    "price": 158,
+    "price": 156,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -496,7 +542,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 275,
+    "price": 272,
     "priceCurrency": "CAD",
     "weightG": 168,
     "dropMm": 8,
@@ -528,7 +574,7 @@
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (275 vs 206 CAD)"
+    "Harga di atas median kategorinya (272 vs 204 CAD)"
    ],
    "auto": true
   },
@@ -576,7 +622,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 275,
+    "price": 272,
     "priceCurrency": "AUD",
     "weightG": 160,
     "dropMm": 3
@@ -607,7 +653,7 @@
    "minus": [
     "Drop rendah (3 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi",
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (275 vs 206 AUD)"
+    "Harga di atas median kategorinya (272 vs 204 AUD)"
    ],
    "auto": true
   },
@@ -623,7 +669,7 @@
     "dropMm": 8,
     "waterproof": true,
     "trail": true,
-    "price": 188,
+    "price": 185,
     "priceCurrency": "CAD",
     "stackMm": 33.5
    },
@@ -651,7 +697,7 @@
    ],
    "minus": [
     "Versi tahan air biasanya lebih panas di cuaca tropis",
-    "Harga di atas median kategorinya (188 vs 154 CAD)"
+    "Harga di atas median kategorinya (185 vs 154 CAD)"
    ],
    "auto": true
   },
@@ -666,7 +712,7 @@
     "weightG": 188,
     "dropMm": 8,
     "plate": "carbon",
-    "price": 250,
+    "price": 247,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -689,7 +735,7 @@
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (250 vs 206 AUD)"
+    "Harga di atas median kategorinya (247 vs 204 AUD)"
    ],
    "auto": true
   },
@@ -702,7 +748,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 179,
+    "price": 177,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -736,17 +782,16 @@
    "approx": true,
    "use": "trail",
    "specs": {
-    "weightG": 275,
     "dropMm": 4,
+    "stackMm": 28,
     "trail": true,
-    "price": 122,
-    "priceCurrency": "CAD",
-    "stackMm": 28
+    "price": 84,
+    "priceCurrency": "CAD"
    },
    "image": {
-    "url": "https://cdn.shopify.com/s/files/1/0741/1015/files/lead_9d9af574-63ce-46db-a774-a45e7134c946.png?width=480",
+    "url": "https://cdn.shopify.com/s/files/1/0741/1015/files/S21015_300_Lead.png?width=480",
     "credit": "Vancouver Running Co.",
-    "page": "https://vanrunco.com/products/saucony-peregrine-15-mens-s20990-100"
+    "page": "https://vanrunco.com/products/saucony-peregrine-15-unisex-s21015-300"
    },
    "source": {
     "label": "Vancouver Running Co.",
@@ -755,11 +800,11 @@
    "sources": [
     {
      "label": "Vancouver Running Co.",
-     "url": "https://vanrunco.com/products/saucony-peregrine-15-mens-s20990-100"
+     "url": "https://vanrunco.com/products/saucony-peregrine-15-unisex-s21015-300"
     }
    ],
    "plus": [
-    "Harga di bawah median kategorinya (122 vs 154 CAD)"
+    "Harga di bawah median kategorinya (84 vs 154 CAD)"
    ],
    "minus": [
     "Bantalan tipis (stack 28 mm), kurang empuk untuk long run",
@@ -846,7 +891,7 @@
     "dropMm": 6,
     "stackMm": 39,
     "waterproof": true,
-    "price": 172,
+    "price": 171,
     "priceCurrency": "CAD"
    },
    "image": {
@@ -869,7 +914,8 @@
     "Tahan air (Gore-Tex/waterproof)"
    ],
    "minus": [
-    "Versi tahan air biasanya lebih panas di cuaca tropis"
+    "Versi tahan air biasanya lebih panas di cuaca tropis",
+    "Harga di atas median kategorinya (171 vs 148 CAD)"
    ],
    "auto": true
   },
@@ -882,7 +928,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 260,
+    "price": 257,
     "priceCurrency": "AUD",
     "weightG": 135,
     "dropMm": 3,
@@ -915,7 +961,7 @@
    "minus": [
     "Drop rendah (3 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi",
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (260 vs 206 AUD)"
+    "Harga di atas median kategorinya (257 vs 204 AUD)"
    ],
    "auto": true
   },
@@ -953,6 +999,7 @@
     "Tahan air (Gore-Tex/waterproof)"
    ],
    "minus": [
+    "Lebih berat dari kebanyakan di kategorinya (274 g vs median 227 g)",
     "Drop rendah (4 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi",
     "Versi tahan air biasanya lebih panas di cuaca tropis"
    ],
@@ -1007,7 +1054,7 @@
    "use": "tempo",
    "specs": {
     "plate": "plate",
-    "price": 155,
+    "price": 153,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1027,7 +1074,7 @@
    ],
    "plus": [
     "Ada plate untuk dorongan di pace cepat",
-    "Harga di bawah median kategorinya (155 vs 187 AUD)"
+    "Harga di bawah median kategorinya (153 vs 185 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -1065,7 +1112,7 @@
    "plus": [
     "Bantalan tebal (stack 39 mm)",
     "Pakai carbon plate untuk race dan sesi cepat",
-    "Harga di bawah median kategorinya (136 vs 206 CAD)"
+    "Harga di bawah median kategorinya (136 vs 204 CAD)"
    ],
    "minus": [
     "Lebih berat dari kebanyakan di kategorinya (230 g vs median 188 g)",
@@ -1083,7 +1130,7 @@
    "specs": {
     "stackMm": 38,
     "plate": "plate",
-    "price": 206,
+    "price": 204,
     "priceCurrency": "CAD",
     "weightG": 198,
     "dropMm": 8
@@ -1108,7 +1155,7 @@
     }
    ],
    "plus": [
-    "Ringan untuk kategorinya (198 g vs median 220 g)",
+    "Ringan untuk kategorinya (198 g vs median 230 g)",
     "Bantalan tebal (stack 38 mm)",
     "Ada plate untuk dorongan di pace cepat"
    ],
@@ -1125,7 +1172,7 @@
    "specs": {
     "weightG": 293,
     "trail": true,
-    "price": 152,
+    "price": 150,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1157,7 +1204,7 @@
    "specs": {
     "weightG": 330,
     "dropMm": 8,
-    "price": 181,
+    "price": 179,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1177,8 +1224,8 @@
    ],
    "plus": [],
    "minus": [
-    "Lebih berat dari kebanyakan di kategorinya (330 g vs median 265 g)",
-    "Harga di atas median kategorinya (181 vs 143 AUD)"
+    "Lebih berat dari kebanyakan di kategorinya (330 g vs median 227 g)",
+    "Harga di atas median kategorinya (179 vs 143 AUD)"
    ],
    "auto": true
   },
@@ -1191,16 +1238,16 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 261,
+    "price": 258,
     "priceCurrency": "CAD",
     "weightG": 175,
     "dropMm": 4,
     "stackMm": 39
    },
    "image": {
-    "url": "https://cdn.shopify.com/s/files/1/0288/5962/files/Womens-adidas-Adizero-Adios-Pro-5-White_Shadow-Red_Royal-Blue-KJ7041.jpg?width=480",
+    "url": "https://cdn.shopify.com/s/files/1/0288/5962/files/Mens-adidas-Adizero-Adios-Pro-5-Grey-Four_Silver-Metallic_Core-Black-KZ9490.jpg?width=480",
     "credit": "Pace Athletic",
-    "page": "https://www.paceathletic.com/products/womens-adidas-adizero-adios-pro-5-kj7041"
+    "page": "https://www.paceathletic.com/products/mens-adidas-adizero-adios-pro-5-kz9490"
    },
    "source": {
     "label": "Pace Athletic",
@@ -1209,7 +1256,7 @@
    "sources": [
     {
      "label": "Pace Athletic",
-     "url": "https://www.paceathletic.com/products/womens-adidas-adizero-adios-pro-5-kj7041"
+     "url": "https://www.paceathletic.com/products/mens-adidas-adizero-adios-pro-5-kz9490"
     },
     {
      "label": "Up There Athletics",
@@ -1227,7 +1274,7 @@
    "minus": [
     "Drop rendah (4 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi",
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (261 vs 206 CAD)"
+    "Harga di atas median kategorinya (258 vs 204 CAD)"
    ],
    "auto": true
   },
@@ -1265,7 +1312,7 @@
     "Tahan air (Gore-Tex/waterproof)"
    ],
    "minus": [
-    "Lebih berat dari kebanyakan di kategorinya (325 g vs median 265 g)",
+    "Lebih berat dari kebanyakan di kategorinya (325 g vs median 227 g)",
     "Bantalan tipis (stack 23 mm), kurang empuk untuk long run",
     "Versi tahan air biasanya lebih panas di cuaca tropis"
    ],
@@ -1281,7 +1328,7 @@
    "specs": {
     "waterproof": true,
     "trail": true,
-    "price": 179,
+    "price": 177,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1303,8 +1350,7 @@
     "Tahan air (Gore-Tex/waterproof)"
    ],
    "minus": [
-    "Versi tahan air biasanya lebih panas di cuaca tropis",
-    "Harga di atas median kategorinya (179 vs 154 AUD)"
+    "Versi tahan air biasanya lebih panas di cuaca tropis"
    ],
    "auto": true
   },
@@ -1321,7 +1367,7 @@
     "stackMm": 37,
     "waterproof": true,
     "trail": true,
-    "price": 163,
+    "price": 161,
     "priceCurrency": "CAD"
    },
    "image": {
@@ -1364,7 +1410,7 @@
     "dropMm": 4,
     "stackMm": 40,
     "plate": "carbon",
-    "price": 225,
+    "price": 222,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1400,7 +1446,7 @@
    "approx": true,
    "use": "daily",
    "specs": {
-    "price": 93,
+    "price": 92,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1419,7 +1465,7 @@
     }
    ],
    "plus": [
-    "Harga di bawah median kategorinya (93 vs 143 AUD)"
+    "Harga di bawah median kategorinya (92 vs 143 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -1433,7 +1479,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 138,
+    "price": 136,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1464,7 +1510,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 125,
+    "price": 124,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1483,7 +1529,7 @@
     }
    ],
    "plus": [
-    "Harga di bawah median kategorinya (125 vs 154 AUD)"
+    "Harga di bawah median kategorinya (124 vs 154 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -1497,7 +1543,7 @@
    "use": "long",
    "specs": {
     "waterproof": true,
-    "price": 155,
+    "price": 153,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1534,7 +1580,7 @@
     "weightG": 298,
     "dropMm": 10,
     "trail": true,
-    "price": 165,
+    "price": 163,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1571,7 +1617,7 @@
     "weightG": 258,
     "dropMm": 10,
     "trail": true,
-    "price": 158,
+    "price": 156,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1606,7 +1652,7 @@
     "weightG": 300.5,
     "dropMm": 8,
     "trail": true,
-    "price": 139,
+    "price": 137,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1643,7 +1689,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 206,
+    "price": 204,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1663,7 +1709,7 @@
    ],
    "plus": [],
    "minus": [
-    "Harga di atas median kategorinya (206 vs 154 AUD)"
+    "Harga di atas median kategorinya (204 vs 154 AUD)"
    ],
    "auto": true
   },
@@ -1676,7 +1722,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 175,
+    "price": 173,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1696,7 +1742,7 @@
    ],
    "plus": [
     "Pakai carbon plate untuk race dan sesi cepat",
-    "Harga di bawah median kategorinya (175 vs 206 AUD)"
+    "Harga di bawah median kategorinya (173 vs 204 AUD)"
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian"
@@ -1714,7 +1760,7 @@
     "weightG": 154,
     "dropMm": 8,
     "plate": "carbon",
-    "price": 237,
+    "price": 235,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1738,7 +1784,7 @@
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (237 vs 206 AUD)"
+    "Harga di atas median kategorinya (235 vs 204 AUD)"
    ],
    "auto": true
   },
@@ -1754,7 +1800,7 @@
     "dropMm": 5,
     "stackMm": 46,
     "plate": "plate",
-    "price": 200,
+    "price": 198,
     "priceCurrency": "CAD"
    },
    "image": {
@@ -1796,7 +1842,7 @@
     "weightG": 238,
     "dropMm": 0,
     "stackMm": 22,
-    "price": 156,
+    "price": 155,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1814,9 +1860,7 @@
      "url": "https://upthereathletics.com/products/altra-mens-vanish-pulse-white-fiery-coral"
     }
    ],
-   "plus": [
-    "Ringan untuk kategorinya (238 g vs median 265 g)"
-   ],
+   "plus": [],
    "minus": [
     "Bantalan tipis (stack 22 mm), kurang empuk untuk long run",
     "Drop rendah (0 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi"
@@ -1831,7 +1875,7 @@
    "approx": true,
    "use": "daily",
    "specs": {
-    "price": 94,
+    "price": 93,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1850,7 +1894,7 @@
     }
    ],
    "plus": [
-    "Harga di bawah median kategorinya (94 vs 143 AUD)"
+    "Harga di bawah median kategorinya (93 vs 143 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -1863,9 +1907,9 @@
    "approx": true,
    "use": "daily",
    "specs": {
-    "price": 179,
+    "price": 177,
     "priceCurrency": "AUD",
-    "weightG": 265,
+    "weightG": 215,
     "dropMm": 10
    },
    "image": {
@@ -1884,14 +1928,14 @@
     },
     {
      "label": "Up There Athletics",
-     "url": "https://upthereathletics.com/products/nike-mens-pegasus-plus-2-rsg-stealth-purple-dynasty-volt"
+     "url": "https://upthereathletics.com/products/nike-womens-pegasus-plus-2-rsg-white-purple-dynasty-volt-fuchsia-dream"
     }
    ],
    "plus": [
     "Drop 10 mm, ramah untuk pelari yang mendarat di tumit"
    ],
    "minus": [
-    "Harga di atas median kategorinya (179 vs 143 AUD)"
+    "Harga di atas median kategorinya (177 vs 143 AUD)"
    ],
    "auto": true
   },
@@ -1904,7 +1948,7 @@
    "use": "tempo",
    "specs": {
     "plate": "plate",
-    "price": 200,
+    "price": 198,
     "priceCurrency": "AUD",
     "weightG": 212,
     "dropMm": 8
@@ -1942,7 +1986,7 @@
    "approx": true,
    "use": "daily",
    "specs": {
-    "price": 77,
+    "price": 76,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1961,7 +2005,7 @@
     }
    ],
    "plus": [
-    "Harga di bawah median kategorinya (77 vs 143 AUD)"
+    "Harga di bawah median kategorinya (76 vs 143 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -1976,7 +2020,7 @@
    "specs": {
     "plate": "carbon",
     "trail": true,
-    "price": 220,
+    "price": 217,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -1999,7 +2043,7 @@
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (220 vs 154 AUD)"
+    "Harga di atas median kategorinya (217 vs 154 AUD)"
    ],
    "auto": true
   },
@@ -2012,7 +2056,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 155,
+    "price": 153,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2043,7 +2087,7 @@
    "use": "long",
    "specs": {
     "stability": true,
-    "price": 129,
+    "price": 128,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2077,7 +2121,7 @@
    "specs": {
     "stability": true,
     "trail": true,
-    "price": 169,
+    "price": 167,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2110,7 +2154,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 235,
+    "price": 232,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2144,7 +2188,7 @@
    "approx": true,
    "use": "daily",
    "specs": {
-    "price": 135,
+    "price": 133,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2175,7 +2219,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 139,
+    "price": 137,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2208,7 +2252,7 @@
     "weightG": 260,
     "dropMm": 8,
     "trail": true,
-    "price": 169,
+    "price": 167,
     "priceCurrency": "CAD",
     "stackMm": 33.5
    },
@@ -2247,7 +2291,7 @@
     "dropMm": 6,
     "stackMm": 31,
     "trail": true,
-    "price": 172,
+    "price": 171,
     "priceCurrency": "CAD"
    },
    "image": {
@@ -2315,6 +2359,38 @@
    "auto": true
   },
   {
+   "id": "saucony-ride-18",
+   "brand": "Saucony",
+   "model": "Ride 18",
+   "released": "2026-08-04",
+   "approx": true,
+   "use": "daily",
+   "specs": {
+    "weightG": 227,
+    "dropMm": 8,
+    "price": 129,
+    "priceCurrency": "CAD"
+   },
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0741/1015/files/lead_49f6102d-8e3b-484e-a28f-ecfa584a7ba2.png?width=480",
+    "credit": "Vancouver Running Co.",
+    "page": "https://vanrunco.com/products/saucony-ride-18-womens-s11000-100"
+   },
+   "source": {
+    "label": "Vancouver Running Co.",
+    "url": "https://vanrunco.com/products/saucony-ride-18-womens-s11000-100"
+   },
+   "sources": [
+    {
+     "label": "Vancouver Running Co.",
+     "url": "https://vanrunco.com/products/saucony-ride-18-womens-s11000-100"
+    }
+   ],
+   "plus": [],
+   "minus": [],
+   "auto": true
+  },
+  {
    "id": "asics-fujispeed-4",
    "brand": "ASICS",
    "model": "Fujispeed 4",
@@ -2324,7 +2400,7 @@
    "specs": {
     "plate": "plate",
     "trail": true,
-    "price": 135,
+    "price": 133,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2392,7 +2468,7 @@
    "specs": {
     "weightG": 158,
     "dropMm": 4,
-    "price": 275,
+    "price": 272,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2415,7 +2491,7 @@
    ],
    "minus": [
     "Drop rendah (4 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi",
-    "Harga di atas median kategorinya (275 vs 206 AUD)"
+    "Harga di atas median kategorinya (272 vs 204 AUD)"
    ],
    "auto": true
   },
@@ -2449,7 +2525,7 @@
     }
    ],
    "plus": [
-    "Ringan untuk kategorinya (129 g vs median 265 g)"
+    "Ringan untuk kategorinya (129 g vs median 227 g)"
    ],
    "minus": [
     "Bantalan tipis (stack 20.5 mm), kurang empuk untuk long run",
@@ -2506,7 +2582,7 @@
    "approx": true,
    "use": "daily",
    "specs": {
-    "price": 129,
+    "price": 128,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2538,7 +2614,7 @@
    "specs": {
     "weightG": 191,
     "dropMm": 4,
-    "price": 237,
+    "price": 235,
     "priceCurrency": "CAD",
     "stackMm": 39
    },
@@ -2562,12 +2638,12 @@
     }
    ],
    "plus": [
-    "Ringan untuk kategorinya (191 g vs median 265 g)",
+    "Ringan untuk kategorinya (191 g vs median 227 g)",
     "Bantalan tebal (stack 39 mm)"
    ],
    "minus": [
     "Drop rendah (4 mm): butuh adaptasi betis kalau biasa sepatu drop tinggi",
-    "Harga di atas median kategorinya (237 vs 143 CAD)"
+    "Harga di atas median kategorinya (235 vs 143 CAD)"
    ],
    "auto": true
   },
@@ -2580,7 +2656,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 143,
+    "price": 142,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2612,7 +2688,7 @@
    "specs": {
     "plate": "carbon",
     "trail": true,
-    "price": 247,
+    "price": 245,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2635,7 +2711,7 @@
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (247 vs 154 AUD)"
+    "Harga di atas median kategorinya (245 vs 154 AUD)"
    ],
    "auto": true
   },
@@ -2648,7 +2724,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 116,
+    "price": 114,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2667,7 +2743,7 @@
     }
    ],
    "plus": [
-    "Harga di bawah median kategorinya (116 vs 154 AUD)"
+    "Harga di bawah median kategorinya (114 vs 154 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -2681,7 +2757,7 @@
    "use": "tempo",
    "specs": {
     "plate": "plate",
-    "price": 187,
+    "price": 185,
     "priceCurrency": "AUD",
     "weightG": 286
    },
@@ -2708,7 +2784,7 @@
     "Ada plate untuk dorongan di pace cepat"
    ],
    "minus": [
-    "Lebih berat dari kebanyakan di kategorinya (286 g vs median 220 g)"
+    "Lebih berat dari kebanyakan di kategorinya (286 g vs median 230 g)"
    ],
    "auto": true
   },
@@ -2721,7 +2797,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 229,
+    "price": 226,
     "priceCurrency": "AUD",
     "weightG": 192,
     "dropMm": 7
@@ -2765,7 +2841,7 @@
     "dropMm": 0,
     "stackMm": 28,
     "trail": true,
-    "price": 169,
+    "price": 167,
     "priceCurrency": "CAD"
    },
    "image": {
@@ -2805,7 +2881,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 196,
+    "price": 194,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2840,7 +2916,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 155,
+    "price": 153,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2860,7 +2936,7 @@
    ],
    "plus": [
     "Pakai carbon plate untuk race dan sesi cepat",
-    "Harga di bawah median kategorinya (155 vs 206 AUD)"
+    "Harga di bawah median kategorinya (153 vs 204 AUD)"
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian"
@@ -2876,7 +2952,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 145,
+    "price": 143,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2896,7 +2972,7 @@
    ],
    "plus": [
     "Pakai carbon plate untuk race dan sesi cepat",
-    "Harga di bawah median kategorinya (145 vs 206 AUD)"
+    "Harga di bawah median kategorinya (143 vs 204 AUD)"
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian"
@@ -2912,7 +2988,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 186,
+    "price": 184,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2948,7 +3024,7 @@
    "specs": {
     "weightG": 165,
     "plate": "carbon",
-    "price": 165,
+    "price": 163,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -2969,7 +3045,7 @@
    "plus": [
     "Ringan untuk kategorinya (165 g vs median 188 g)",
     "Pakai carbon plate untuk race dan sesi cepat",
-    "Harga di bawah median kategorinya (165 vs 206 AUD)"
+    "Harga di bawah median kategorinya (163 vs 204 AUD)"
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian"
@@ -2986,7 +3062,7 @@
    "specs": {
     "dropMm": 12,
     "stability": true,
-    "price": 112,
+    "price": 110,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3007,7 +3083,7 @@
    "plus": [
     "Drop 12 mm, ramah untuk pelari yang mendarat di tumit",
     "Disebut sebagai sepatu stability/support",
-    "Harga di bawah median kategorinya (112 vs 150 AUD)"
+    "Harga di bawah median kategorinya (110 vs 148 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -3020,7 +3096,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 134,
+    "price": 133,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3051,7 +3127,7 @@
    "use": "long",
    "specs": {
     "dropMm": 10,
-    "price": 173,
+    "price": 171,
     "priceCurrency": "CAD",
     "stackMm": 43
    },
@@ -3079,7 +3155,7 @@
     "Drop 10 mm, ramah untuk pelari yang mendarat di tumit"
    ],
    "minus": [
-    "Harga di atas median kategorinya (173 vs 150 CAD)"
+    "Harga di atas median kategorinya (171 vs 148 CAD)"
    ],
    "auto": true
   },
@@ -3091,7 +3167,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 150,
+    "price": 148,
     "priceCurrency": "CAD",
     "weightG": 242,
     "dropMm": 8,
@@ -3136,7 +3212,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 139,
+    "price": 137,
     "priceCurrency": "AUD",
     "weightG": 327,
     "dropMm": 0,
@@ -3177,7 +3253,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 145,
+    "price": 143,
     "priceCurrency": "CAD",
     "weightG": 283,
     "dropMm": 8,
@@ -3249,7 +3325,7 @@
     "Harga di bawah median kategorinya (102 vs 143 CAD)"
    ],
    "minus": [
-    "Lebih berat dari kebanyakan di kategorinya (311 g vs median 265 g)"
+    "Lebih berat dari kebanyakan di kategorinya (311 g vs median 227 g)"
    ],
    "auto": true
   },
@@ -3262,7 +3338,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 118,
+    "price": 117,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3281,7 +3357,7 @@
     }
    ],
    "plus": [
-    "Harga di bawah median kategorinya (118 vs 154 AUD)"
+    "Harga di bawah median kategorinya (117 vs 154 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -3295,7 +3371,7 @@
    "use": "trail",
    "specs": {
     "trail": true,
-    "price": 173,
+    "price": 171,
     "priceCurrency": "CAD",
     "weightG": 323,
     "dropMm": 4,
@@ -3339,7 +3415,7 @@
     "weightG": 159,
     "stackMm": 20,
     "plate": "carbon",
-    "price": 312,
+    "price": 309,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3364,7 +3440,7 @@
    "minus": [
     "Bantalan tipis (stack 20 mm), kurang empuk untuk long run",
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (312 vs 206 AUD)"
+    "Harga di atas median kategorinya (309 vs 204 AUD)"
    ],
    "auto": true
   },
@@ -3376,7 +3452,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 139,
+    "price": 137,
     "priceCurrency": "AUD",
     "weightG": 215,
     "dropMm": 8,
@@ -3421,7 +3497,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 125,
+    "price": 124,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3441,7 +3517,7 @@
    ],
    "plus": [
     "Pakai carbon plate untuk race dan sesi cepat",
-    "Harga di bawah median kategorinya (125 vs 206 AUD)"
+    "Harga di bawah median kategorinya (124 vs 204 AUD)"
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian"
@@ -3456,17 +3532,17 @@
    "approx": true,
    "use": "trail",
    "specs": {
-    "weightG": 232,
+    "weightG": 275,
     "dropMm": 7,
     "stackMm": 44,
     "trail": true,
-    "price": 98,
+    "price": 161,
     "priceCurrency": "AUD"
    },
    "image": {
-    "url": "https://cdn.shopify.com/s/files/1/0524/9024/0175/files/hoka-running-womens-challenger-8-stucco-asphalt-grey-1168717-SPHL-1.jpg?width=480",
+    "url": "https://cdn.shopify.com/s/files/1/0524/9024/0175/files/hoka-running-mens-challenger-8-barley-barley-flour-1.jpg?width=480",
     "credit": "Up There Athletics",
-    "page": "https://upthereathletics.com/products/hoka-womens-challenger-8-stucco-asphalt-grey"
+    "page": "https://upthereathletics.com/products/mens-challenger-8-barley-barley-flour"
    },
    "source": {
     "label": "Up There Athletics",
@@ -3475,13 +3551,11 @@
    "sources": [
     {
      "label": "Up There Athletics",
-     "url": "https://upthereathletics.com/products/hoka-womens-challenger-8-stucco-asphalt-grey"
+     "url": "https://upthereathletics.com/products/mens-challenger-8-barley-barley-flour"
     }
    ],
    "plus": [
-    "Ringan untuk kategorinya (232 g vs median 272 g)",
-    "Bantalan tebal (stack 44 mm)",
-    "Harga di bawah median kategorinya (98 vs 154 AUD)"
+    "Bantalan tebal (stack 44 mm)"
    ],
    "minus": [],
    "auto": true
@@ -3527,7 +3601,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 234,
+    "price": 231,
     "priceCurrency": "CAD",
     "weightG": 185,
     "dropMm": 5,
@@ -3608,7 +3682,7 @@
    "minus": [
     "Lebih berat dari kebanyakan di kategorinya (204 g vs median 188 g)",
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (264 vs 206 CAD)"
+    "Harga di atas median kategorinya (264 vs 204 CAD)"
    ],
    "auto": true
   },
@@ -3620,7 +3694,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 143,
+    "price": 142,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3651,7 +3725,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 145,
+    "price": 143,
     "priceCurrency": "CAD",
     "weightG": 199,
     "dropMm": 8,
@@ -3679,7 +3753,7 @@
    "plus": [
     "Bantalan tebal (stack 39.5 mm)",
     "Pakai carbon plate untuk race dan sesi cepat",
-    "Harga di bawah median kategorinya (145 vs 206 CAD)"
+    "Harga di bawah median kategorinya (143 vs 204 CAD)"
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian"
@@ -3695,7 +3769,7 @@
    "use": "tempo",
    "specs": {
     "plate": "plate",
-    "price": 77,
+    "price": 76,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3715,7 +3789,7 @@
    ],
    "plus": [
     "Ada plate untuk dorongan di pace cepat",
-    "Harga di bawah median kategorinya (77 vs 187 AUD)"
+    "Harga di bawah median kategorinya (76 vs 185 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -3729,7 +3803,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 183,
+    "price": 181,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3763,7 +3837,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 116,
+    "price": 114,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3782,7 +3856,7 @@
     }
    ],
    "plus": [
-    "Harga di bawah median kategorinya (116 vs 150 AUD)"
+    "Harga di bawah median kategorinya (114 vs 148 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -3796,7 +3870,7 @@
    "use": "tempo",
    "specs": {
     "plate": "plate",
-    "price": 132,
+    "price": 131,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3816,7 +3890,7 @@
    ],
    "plus": [
     "Ada plate untuk dorongan di pace cepat",
-    "Harga di bawah median kategorinya (132 vs 187 AUD)"
+    "Harga di bawah median kategorinya (131 vs 185 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -3830,7 +3904,7 @@
    "use": "long",
    "specs": {
     "stability": true,
-    "price": 120,
+    "price": 118,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3850,7 +3924,7 @@
    ],
    "plus": [
     "Disebut sebagai sepatu stability/support",
-    "Harga di bawah median kategorinya (120 vs 150 AUD)"
+    "Harga di bawah median kategorinya (118 vs 148 AUD)"
    ],
    "minus": [],
    "auto": true
@@ -3863,7 +3937,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 135,
+    "price": 133,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3893,7 +3967,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 199,
+    "price": 197,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3913,7 +3987,7 @@
    ],
    "plus": [],
    "minus": [
-    "Harga di atas median kategorinya (199 vs 150 AUD)"
+    "Harga di atas median kategorinya (197 vs 148 AUD)"
    ],
    "auto": true
   },
@@ -3925,7 +3999,7 @@
    "approx": true,
    "use": "long",
    "specs": {
-    "price": 147,
+    "price": 146,
     "priceCurrency": "AUD",
     "weightG": 320,
     "dropMm": 6
@@ -3965,7 +4039,7 @@
    "specs": {
     "dropMm": 10,
     "stability": true,
-    "price": 175,
+    "price": 173,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -3988,7 +4062,7 @@
     "Disebut sebagai sepatu stability/support"
    ],
    "minus": [
-    "Harga di atas median kategorinya (175 vs 150 AUD)"
+    "Harga di atas median kategorinya (173 vs 148 AUD)"
    ],
    "auto": true
   },
@@ -4002,7 +4076,7 @@
    "specs": {
     "weightG": 220,
     "plate": "carbon",
-    "price": 165,
+    "price": 163,
     "priceCurrency": "CAD",
     "dropMm": 8,
     "stackMm": 38
@@ -4033,7 +4107,7 @@
    "plus": [
     "Bantalan tebal (stack 38 mm)",
     "Pakai carbon plate untuk race dan sesi cepat",
-    "Harga di bawah median kategorinya (165 vs 206 CAD)"
+    "Harga di bawah median kategorinya (163 vs 204 CAD)"
    ],
    "minus": [
     "Lebih berat dari kebanyakan di kategorinya (220 g vs median 188 g)",
@@ -4050,7 +4124,7 @@
    "use": "race",
    "specs": {
     "dropMm": 8,
-    "price": 172,
+    "price": 204,
     "priceCurrency": "CAD"
    },
    "image": {
@@ -4072,9 +4146,7 @@
      "url": "https://vanrunco.com/products/puma-fast-fwd-nitro-elite-2-womens-31369302"
     }
    ],
-   "plus": [
-    "Harga di bawah median kategorinya (172 vs 206 CAD)"
-   ],
+   "plus": [],
    "minus": [],
    "auto": true
   },
@@ -4111,7 +4183,7 @@
     "Bantalan tebal (stack 40 mm)"
    ],
    "minus": [
-    "Harga di atas median kategorinya (206 vs 150 CAD)"
+    "Harga di atas median kategorinya (206 vs 148 CAD)"
    ],
    "auto": true
   },
@@ -4157,7 +4229,7 @@
    "use": "race",
    "specs": {
     "plate": "carbon",
-    "price": 241,
+    "price": 238,
     "priceCurrency": "CAD",
     "dropMm": 8,
     "stackMm": 39.5
@@ -4187,7 +4259,7 @@
    ],
    "minus": [
     "Carbon plate: lebih cepat aus/kurang ekonomis kalau dipakai harian",
-    "Harga di atas median kategorinya (241 vs 206 CAD)"
+    "Harga di atas median kategorinya (238 vs 204 CAD)"
    ],
    "auto": true
   },
@@ -4202,7 +4274,7 @@
     "weightG": 229,
     "dropMm": 8,
     "plate": "plate",
-    "price": 35,
+    "price": 34,
     "priceCurrency": "AUD"
    },
    "image": {
@@ -4222,7 +4294,7 @@
    ],
    "plus": [
     "Ada plate untuk dorongan di pace cepat",
-    "Harga di bawah median kategorinya (35 vs 206 AUD)"
+    "Harga di bawah median kategorinya (34 vs 204 AUD)"
    ],
    "minus": [
     "Lebih berat dari kebanyakan di kategorinya (229 g vs median 188 g)"
@@ -4271,7 +4343,7 @@
    "use": "tempo",
    "specs": {
     "plate": "plate",
-    "price": 165,
+    "price": 163,
     "priceCurrency": "AUD",
     "weightG": 220,
     "dropMm": 8
@@ -4309,7 +4381,7 @@
    "approx": true,
    "use": "tempo",
    "specs": {
-    "price": 229,
+    "price": 226,
     "priceCurrency": "CAD",
     "weightG": 230,
     "dropMm": 8,
@@ -4342,7 +4414,7 @@
     "Bantalan tebal (stack 46 mm)"
    ],
    "minus": [
-    "Harga di atas median kategorinya (229 vs 187 CAD)"
+    "Harga di atas median kategorinya (226 vs 185 CAD)"
    ],
    "auto": true
   },
@@ -4418,76 +4490,6 @@
    "minus": [
     "Lebih berat dari kebanyakan di kategorinya (309 g vs median 272 g)"
    ],
-   "auto": true
-  },
-  {
-   "id": "on-running-cloudhorizon-2-waterproof",
-   "brand": "On",
-   "model": "Running Cloudhorizon 2 Waterproof",
-   "released": "2026-05-04",
-   "approx": true,
-   "use": "trail",
-   "specs": {
-    "waterproof": true,
-    "trail": true,
-    "price": 213,
-    "priceCurrency": "AUD"
-   },
-   "image": {
-    "url": "https://cdn.shopify.com/s/files/1/0288/5962/files/Womens-On-Running-Cloudhorizon-2-Waterproof-Black_Black-3WG10201043.jpg?width=480",
-    "credit": "Pace Athletic",
-    "page": "https://www.paceathletic.com/products/womens-on-running-cloudhorizon-2-waterproof-3wg10201043"
-   },
-   "source": {
-    "label": "Pace Athletic",
-    "url": "https://www.paceathletic.com/products/womens-on-running-cloudhorizon-2-waterproof-3wg10201043"
-   },
-   "sources": [
-    {
-     "label": "Pace Athletic",
-     "url": "https://www.paceathletic.com/products/womens-on-running-cloudhorizon-2-waterproof-3wg10201043"
-    }
-   ],
-   "plus": [
-    "Tahan air (Gore-Tex/waterproof)"
-   ],
-   "minus": [
-    "Versi tahan air biasanya lebih panas di cuaca tropis",
-    "Harga di atas median kategorinya (213 vs 154 AUD)"
-   ],
-   "auto": true
-  },
-  {
-   "id": "on-running-ultra-quiver",
-   "brand": "On",
-   "model": "Running Ultra Quiver",
-   "released": "2026-05-01",
-   "approx": true,
-   "use": "trail",
-   "specs": {
-    "trail": true,
-    "price": 42,
-    "priceCurrency": "AUD"
-   },
-   "image": {
-    "url": "https://cdn.shopify.com/s/files/1/0288/5962/files/On-Running-Ultra-Quiver-Black-2UF30110553.jpg?width=480",
-    "credit": "Pace Athletic",
-    "page": "https://www.paceathletic.com/products/on-running-ultra-quiver"
-   },
-   "source": {
-    "label": "Pace Athletic",
-    "url": "https://www.paceathletic.com/products/on-running-ultra-quiver"
-   },
-   "sources": [
-    {
-     "label": "Pace Athletic",
-     "url": "https://www.paceathletic.com/products/on-running-ultra-quiver"
-    }
-   ],
-   "plus": [
-    "Harga di bawah median kategorinya (42 vs 154 AUD)"
-   ],
-   "minus": [],
    "auto": true
   }
  ]
